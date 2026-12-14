@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+uniforms.db
+assets/uploads/*
+!assets/uploads/.gitkeep
+.venv/
+
+build/
